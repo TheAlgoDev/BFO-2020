@@ -1,3 +1,21 @@
+## Basic Formal Ontology · Independent study guide
+
+[Open BFO 2020 Core in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#bfo-2020-core) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/bfo/) · [Publisher resource](https://obofoundry.org/ontology/bfo.html)
+
+Distinguishes entities that persist through change from processes that unfold over time.
+
+```mermaid
+flowchart LR
+    A["Pump"] -->|"participates in"| B["Pumping process"]
+    B -->|"occurs in"| C["Plant"]
+```
+
+*Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
+
+This personal fork follows [BFO-ontology/BFO-2020](https://github.com/BFO-ontology/BFO-2020) at [`bd1fb61c5f`](https://github.com/BFO-ontology/BFO-2020/commit/bd1fb61c5fa4e358fc9690f0d214b1ac63fae594). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+---
+
 # Basic Formal Ontology
 This repository maintains the Basic Formal Ontology (BFO) artifact conformant to the requirements specified in [ISO/IEC 21838‑1](https://www.iso.org/standard/71954.html) for top-level ontologies. BFO contains classes and relations representing content common to all areas of scientific investigation, e.g. object, process, etc. and is used as a top-level architecture by numerous ontologies in the [Open Biomedical and Biomedical Ontologies (OBO) Foundry](https://obofoundry.org/), the [Industrial Ontologies Foundry (IOF)](https://oagi.org/pages/industrial-ontologies), and the [Common Core Ontologies](https://github.com/CommonCoreOntology/CommonCoreOntologies) suite. Ontologies conformant to BFO promote interoperability, standardization, and reuse among domain-level ontologies. 
 
