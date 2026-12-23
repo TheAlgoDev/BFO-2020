@@ -1,6 +1,8 @@
 ## Basic Formal Ontology · Independent study guide
 
-[Open BFO 2020 Core in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#bfo-2020-core) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/bfo/) · [Publisher resource](https://obofoundry.org/ontology/bfo.html)
+[Explore Basic Formal Ontology 2020 in WebVOWL](https://webvowl.thompsonaxiomata.com/#bfo-2020-core) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/bfo/) · [Publisher resource](https://obofoundry.org/ontology/bfo.html)
+
+release-2024-01-29 · 2024-02-07 · BFO developers. Official OWL core profile of BFO 2020. [Publisher download](https://raw.githubusercontent.com/BFO-ontology/BFO-2020/release-2024-01-29/src/owl/bfo-core.ttl)
 
 Distinguishes entities that persist through change from processes that unfold over time.
 
