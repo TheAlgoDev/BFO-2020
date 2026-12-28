@@ -14,7 +14,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This personal fork follows [BFO-ontology/BFO-2020](https://github.com/BFO-ontology/BFO-2020) at [`bd1fb61c5f`](https://github.com/BFO-ontology/BFO-2020/commit/bd1fb61c5fa4e358fc9690f0d214b1ac63fae594). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This personal fork follows [BFO-ontology/BFO-2020](https://github.com/BFO-ontology/BFO-2020) at [`d8144f41c3`](https://github.com/BFO-ontology/BFO-2020/commit/d8144f41c3c1c9ddee0b332c525dd58889e72d33). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 ---
 
