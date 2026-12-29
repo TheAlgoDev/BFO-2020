@@ -14,7 +14,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-**Used in [RootViewer](https://rootviewer.com/)**, a 3D plant growth viewer by Thompson Axiomata. Its ontology uses BFO 2020 as the upper level.
+**Used in [RootViewer](https://rootviewer.com/)**, a 3D plant growth viewer. RootViewer is a Thompson Axiomata project, owned by Brent Thompson. Its ontology uses BFO 2020 as the upper level.
 
 This personal fork follows [BFO-ontology/BFO-2020](https://github.com/BFO-ontology/BFO-2020) at [`d8144f41c3`](https://github.com/BFO-ontology/BFO-2020/commit/d8144f41c3c1c9ddee0b332c525dd58889e72d33). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
